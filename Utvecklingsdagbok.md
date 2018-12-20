@@ -1,5 +1,15 @@
 Welcome to the webbutveckling-projekt-2 wiki!
 
+2018-12-20
+Vad gick bra? 
+Skapade timern och började med en grundläggande design till hemsidan. 
+
+Vad gick sämre?
+Jobbade rätt ofokuserat och fick svårt med att komma på idéer för hur hemsidan ska se ut. 
+
+Vad ska du göra nästa gång?
+Fortsätta utveckla hemsidan, gör den finare och utveckla min design idé. 
+
 2018-12-06
 Började skissa i XD. Har valt generell idé och vad hemsidans inriktning. 
 
