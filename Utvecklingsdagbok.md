@@ -1,4 +1,11 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+2019-01-17
+Vad gick bra?
+Gjorde en meny. 
+Vad gick sämre?
+Jobbade lite ofokuserat.
+Vad ska du göra nästa gång?
+Lägga till innehåll och förfina sidornna.
 
 2018-12-20
 Vad gick bra? 
