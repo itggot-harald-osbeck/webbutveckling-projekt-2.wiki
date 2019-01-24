@@ -1,4 +1,11 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+2019-01-24
+Vad gick bra?
+Gjorde merch, kom på nya idéer och planer för hur sidorna ska se ut. 
+Vad gick sämre?
+Skulle vilja få gjort lite mer. 
+Vad ska du göra nästa?
+Förfina sidorna, skapa innehåll till sidorna, bli klar. 
 2019-01-17
 Vad gick bra?
 Gjorde en meny. 
