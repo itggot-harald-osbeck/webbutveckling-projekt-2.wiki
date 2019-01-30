@@ -1,4 +1,11 @@
 Welcome to the webbutveckling-projekt-2 wiki!
+2019-01-(25-30)
+Vad gick bra?
+Implementerade alla tekniker som vi lärt oss till hemsidan till någon del. Blev klar. Gjorde en till meny till "Om Jul" sidan som hade en transition och interna länkar. Gjorde mediaqueries och gjorde en desktop-version av hemsidan. 
+Vad gick sämre?
+Blev klar efter deadline, hemsidan blev inte så estestiskt tilltalande. 
+Vad ska du göra nästa gång?
+Är klar.
 2019-01-24
 Vad gick bra?
 Gjorde merch, kom på nya idéer och planer för hur sidorna ska se ut. 
